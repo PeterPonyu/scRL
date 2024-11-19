@@ -75,7 +75,8 @@ Installation
    :caption: TUTORIALS
 
    notebook/Basics_on_scRL
-   notebook/Application_on_AML
+   notebook/Application1
+   notebook/Application2
 
 .. toctree::
    :maxdepth: 2
